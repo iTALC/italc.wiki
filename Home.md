@@ -1,1 +1,3 @@
-Welcome to the italc wiki!
+Welcome to the iTALC wiki!
+
+[[Creating or improving translations]]
